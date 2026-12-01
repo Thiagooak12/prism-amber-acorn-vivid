@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,560;0,7..72,680;1,7..72,480&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-serif: "Literata", Georgia, "Times New Roman", serif;
+  --color-paper: #f3efe6;
+  --color-ink: #1a2332;
+  --color-muted: #5c6570;
+  --color-line: #e2dacb;
+  --color-card: #fffdf8;
+  --color-sunken: #efeae0;
+  --color-primary: #0e5c4a;
+  --color-primary-fg: #f4faf7;
+  --color-primary-soft: #e4f1ec;
+  --color-accent: #b86a1d;
+  --color-accent-soft: #f8eadc;
+  --color-danger: #8f2d2d;
+  --color-danger-soft: #f8e6e4;
+  --color-ok: #1c6b45;
+  --color-ok-soft: #e5f3eb;
+  --radius-lg: 1rem;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background: #d7ebe4;
+    color: #10241e;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<title>Apostila 202</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    background: #F3EFE6;
+  }
+  body {
+    font-family: "Liberation Serif", "FreeSerif", Georgia, serif;
+    color: #1A2332;
+  }
+  .sheet {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    background:
+      radial-gradient(900px 420px at 78% 0%, rgba(184, 106, 29, 0.11), transparent 62%),
+      radial-gradient(700px 480px at 8% 110%, rgba(14, 92, 74, 0.08), transparent 58%),
+      #F3EFE6;
+  }
+  .spine {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 52px;
+    background: #1A2332;
+  }
+  .spine i {
+    position: absolute;
+    top: 40px;
+    bottom: 40px;
+    left: 12px;
+    width: 1px;
+    background: #B86A1D;
+  }
+  .spine i.r { left: auto; right: 12px; }
+  .band {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 52px;
+    width: 8px;
+    background: #0E5C4A;
+  }
+  .frame {
+    position: absolute;
+    top: 36px;
+    right: 36px;
+    bottom: 36px;
+    left: 92px;
+    border: 1px solid rgba(26, 35, 50, 0.32);
+    pointer-events: none;
+  }
+  .frame::after {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border: 1px solid #B86A1D;
+  }
+  .lockup {
+    position: absolute;
+    inset: 0 48px 0 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .name {
+    margin: 0;
+    font-weight: 400;
+    font-size: 44px;
+    line-height: 1;
+    letter-spacing: 0.48em;
+    text-indent: 0.48em;
+    text-transform: uppercase;
+    color: #0E5C4A;
+  }
+  .num {
+    margin: 18px 0 0;
+    font-weight: 700;
+    font-size: 148px;
+    line-height: 0.8;
+    letter-spacing: 0.02em;
+    color: #0E5C4A;
+  }
+  .rule {
+    width: 120px;
+    height: 2px;
+    margin: 28px 0 20px;
+    background: #B86A1D;
+  }
+  .sub {
+    margin: 0;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 1;
+    letter-spacing: 0.015em;
+    color: #1A2332;
+  }
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="spine"><i></i><i class="r"></i></div>
+    <div class="band"></div>
+    <div class="frame"></div>
+    <div class="lockup">
+      <p class="name">Apostila</p>
+      <p class="num">202</p>
+      <div class="rule"></div>
+      <p class="sub">Técnico em Informática</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Apostila 202 — Técnico em Informática",
+      "hasCanvas": false,
+      "bodyTextLen": 3639,
+      "bodyTextHash": "c06de76bd2029fb3b851ee9be44b5f0cef6b9547c8adca9d59d7439872a65a55",
+      "bodyTextPrefix": "Apostila 202 Técnico em Informática · CRF-MG LIDAS 0/47 CADERNO ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Apostila 202 — Técnico em Informática",
+      "hasCanvas": false,
+      "bodyTextLen": 3379,
+      "bodyTextHash": "2cacfaf2948c4b60b0bb6b667e85ebe7c7284795c6a6270dbcd4370b43065d42",
+      "bodyTextPrefix": "Apostila 202 Técnico em Informática · CRF-MG CADERNO DE ESTUDOS ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
